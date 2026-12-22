@@ -368,8 +368,8 @@ body.opening #world{pointer-events:none}
 #edition{right:var(--inset);font-size:12px;letter-spacing:.13em;color:#fff}
 .bay23{position:absolute;right:var(--inset);bottom:max(var(--bottom),6vh);gap:12px;font-size:11px;opacity:.87}
 .tide23{width:44px;height:1px;background:#fffe}
-.entrance{position:absolute;left:var(--inset);top:52%;transform:translateY(-47%);display:flex;align-items:flex-start;flex-direction:column;animation:landing23 .82s ease-out both}
-@keyframes landing23{from{opacity:0;transform:translateY(-42%)}to{opacity:1;transform:translateY(-47%)}}
+/* Keep the title and controls visible while the WebGL canvas warms up. */
+.entrance{position:absolute;left:var(--inset);top:52%;transform:translateY(-47%);display:flex;align-items:flex-start;flex-direction:column}
 .place23{font-size:clamp(13px,1.1vw,18px);color:var(--sand);gap:10px}
 .place23 span{display:block;background:currentColor;height:2px;width:26px}
 #intro h1{font-family:"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;margin:18px 0 0 -.049em;letter-spacing:-.078em;font-size:clamp(62px,7.45vw,132px);font-weight:850;line-height:1.08;white-space:nowrap;text-shadow:0 6px 24px #031c2938}
@@ -415,7 +415,7 @@ body.opening #world{pointer-events:none}
  .brand23,#edition{top:max(4.8dvh,var(--top));font-size:12px}
  .brand23{gap:10px}.brand23 svg{width:36px}#edition{font-size:11px}
  .bay23{display:none}
- .entrance{top:auto;bottom:max(5dvh,var(--bottom));transform:none;right:var(--inset);animation:none}
+ .entrance{top:auto;bottom:max(5dvh,var(--bottom));transform:none;right:var(--inset)}
  #intro h1{font-size:clamp(56px,15.6vw,84px);margin-top:13px}
  #tag23{margin-top:12px;font-size:16px}
  #startOptions{width:100%;margin-top:26px;gap:9px}
@@ -441,12 +441,12 @@ body.opening #world{pointer-events:none}
  .brand23,#edition{top:3vh;font-size:11px}
  .brand23 svg{width:33px}
  .place23{display:none}
- .entrance{top:54%;bottom:auto;transform:translateY(-45%);animation:none}
+ .entrance{top:54%;bottom:auto;transform:translateY(-45%)}
  #council{top:calc(var(--top) + 53px);right:calc(var(--right) + 49px);flex-direction:row}
  #council button{height:33px;padding:0 7px}
  #warning23{top:calc(var(--top) + 100px);right:calc(var(--right) + 49px);font-size:12px;padding:7px}
 }
-@media(prefers-reduced-motion:reduce){.entrance{animation:none}#startOptions button{transition:none}}
+@media(prefers-reduced-motion:reduce){#startOptions button{transition:none}}
 
 /* Haesol Bay camera controls */
 #modal .quality{grid-template-columns:repeat(4,minmax(0,1fr))}
