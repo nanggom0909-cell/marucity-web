@@ -2,7 +2,7 @@
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#0b2230"><meta name="apple-mobile-web-app-capable" content="yes">
-<title>마루시티 2.7 · 해솔만 이야기</title>
+<title>마루시티 2.8 · 해솔만 이야기</title>
 <style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{--ink:#233551;--cream:#fff9e6;--gold:#ffcd46;--line:#d3c7a5;--green:#128054;--pad:clamp(14px,1.75vw,32px);--top:max(var(--pad),env(safe-area-inset-top));--bottom:max(var(--pad),env(safe-area-inset-bottom));--button:50px;--left:max(var(--pad),env(safe-area-inset-left));--right:max(var(--pad),env(safe-area-inset-right))}
 body,html{width:100%;height:100%;padding:0;margin:0;overflow:hidden;overscroll-behavior:none;background:#49badd;color:var(--ink);font:700 16px/1.35 "Avenir Next","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;user-select:none;-webkit-user-select:none;letter-spacing:-.025em}
@@ -536,6 +536,26 @@ body.clear25 :is(#timeline,#direction,#lens){display:none!important}
  #timeline #tourTabs button{font-size:12px;padding:0 5px}
  #lens #tourLine button{font-size:12px;padding:0 6px}
 }
+
+/* Multi-device controls stay in the title screen and settings. */
+#link28{gap:7px;font-size:14px;font-weight:680;color:#a3ffe3;min-height:44px;margin-top:10px}
+#link28 svg{width:19px;height:19px;stroke-width:1.7}
+#link28[aria-pressed=true] svg{fill:#7dfad310}
+#launch25 button{letter-spacing:-.02em}
+#modal .device28{padding:12px 14px;display:grid;gap:4px;line-height:1.5;background:#2f806618;border:1px solid #40896c4a;border-radius:13px;margin:10px 0 4px}
+#modal .device28 small{font-size:13px;font-weight:600}
+#modal .device28 strong{font-size:18px;overflow-wrap:anywhere}
+#modal .device28 span{font-size:14px}
+#modal #linkInput28{font:600 16px/1.6 ui-monospace,monospace;margin:8px 0 6px;letter-spacing:.04em;text-transform:uppercase;user-select:text}
+#modal #code28{display:block;font:700 clamp(15px,4vw,19px)/1.5 ui-monospace,monospace;text-align:center;user-select:all;white-space:nowrap;letter-spacing:.03em;margin:8px auto 3px}
+#qr28{display:block;image-rendering:pixelated;width:min(240px,54vw,31dvh);height:auto;border-radius:12px;margin:14px auto 8px}
+.cinema #modal .device28{background:#0e1b24;border-color:#314552}
+.cinema #modal .device28 small,.cinema #modal #code28{color:var(--lagoon)}
+.cinema #modal .btn.warning{color:#ffc599;background:#3c3434}
+#modal .syncHelp28{text-align:center;font-size:14px;margin:5px 0}
+@media(max-width:620px){#launch25{width:100%;max-width:348px;justify-content:space-between;gap:6px}#launch25 #link28,#launch25 #import23,#launch25 #fly25{font-size:13px;gap:5px;padding:0}}
+@media(max-width:360px){#launch25 #link28,#launch25 #import23,#launch25 #fly25{font-size:12px;gap:3px}#launch25 svg{max-width:15px}}
+@media(max-height:535px) and (orientation:landscape){#link28{min-height:32px;margin-top:3px;font-size:13px}}
 </style>
 </head>
 <body class="opening">
@@ -547,7 +567,7 @@ body.clear25 :is(#timeline,#direction,#lens){display:none!important}
       <path d="M4 28 16 8l10 16 9-14 16 18M4 33q6 4 12 0t12 0 12 0 12 0M5 40q6 3 12 0t12 0 12 0 10 0"/>
     </svg>MARU CITY
   </div>
-  <span id="edition">WEB　2.7</span>
+  <span id="edition">WEB　2.8</span>
   <div class="entrance">
     <div class="place23"><span></span> 해솔만 이야기</div>
     <h1>마루시티</h1>
@@ -556,7 +576,7 @@ body.clear25 :is(#timeline,#direction,#lens){display:none!important}
       <button id="enter23"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 20 12 7 20Z" fill="currentColor"/></svg><span id="enterTitle">게임 시작</span></button>
       <button id="new23">새 도시</button>
     </div>
-    <div id="launch25"><button id="fly25" hidden><svg viewBox="0 0 24 24"><path d="M2 5h6m8 0h6M5 5v4l3 3m11-7v4l-3 3M5 12h14l-3 4H8zM9 16l-2 4m8-4 2 4"/><circle cx="12" cy="19" r="1"/></svg>드론 비행</button><button id="import23"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V5h7l2 3h9v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2ZM12 17v-6m-3 3 3-3 3 3"/></svg>저장 파일 불러오기</button></div>
+    <div id="launch25"><button id="link28" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18H5a4 4 0 0 1-.3-8A7.2 7.2 0 0 1 18.8 9a4.6 4.6 0 0 1 .2 9h-2M12 21V11m-4 4 4-4 4 4"/></svg><span id="linkLabel28">기기 연결</span></button><button id="fly25" hidden><svg viewBox="0 0 24 24"><path d="M2 5h6m8 0h6M5 5v4l3 3m11-7v4l-3 3M5 12h14l-3 4H8zM9 16l-2 4m8-4 2 4"/><circle cx="12" cy="19" r="1"/></svg>드론 비행</button><button id="import23"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V5h7l2 3h9v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2ZM12 17v-6m-3 3 3-3 3 3"/></svg>파일 불러오기</button></div>
   </div>
   <div class="bay23"><span class="tide23"></span> HAESOL BAY</div>
 </section>
@@ -6068,6 +6088,7 @@ three/build/three.module.js:
    * SPDX-License-Identifier: MIT
    *)
 */
+</script><script>"use strict";var MaruCloud=(()=>{var m=(t,e)=>()=>(e||t((e={exports:{}}).exports,e),e.exports);var K=m((_t,V)=>{V.exports={MODE_NUMBER:1,MODE_ALPHA_NUM:2,MODE_8BIT_BYTE:4,MODE_KANJI:8}});var Z=m((kt,W)=>{var pt=K();function $(t){this.mode=pt.MODE_8BIT_BYTE,this.data=t}$.prototype={getLength:function(){return this.data.length},write:function(t){for(var e=0;e<this.data.length;e++)t.put(this.data.charCodeAt(e),8)}};W.exports=$});var G=m((Nt,z)=>{var p={glog:function(t){if(t<1)throw new Error("glog("+t+")");return p.LOG_TABLE[t]},gexp:function(t){for(;t<0;)t+=255;for(;t>=256;)t-=255;return p.EXP_TABLE[t]},EXP_TABLE:new Array(256),LOG_TABLE:new Array(256)};for(l=0;l<8;l++)p.EXP_TABLE[l]=1<<l;var l;for(l=8;l<256;l++)p.EXP_TABLE[l]=p.EXP_TABLE[l-4]^p.EXP_TABLE[l-5]^p.EXP_TABLE[l-6]^p.EXP_TABLE[l-8];var l;for(l=0;l<255;l++)p.LOG_TABLE[p.EXP_TABLE[l]]=l;var l;z.exports=p});var U=m((Ot,q)=>{var D=G();function k(t,e){if(t.length===void 0)throw new Error(t.length+"/"+e);for(var i=0;i<t.length&&t[i]===0;)i++;this.num=new Array(t.length-i+e);for(var r=0;r<t.length-i;r++)this.num[r]=t[r+i]}k.prototype={get:function(t){return this.num[t]},getLength:function(){return this.num.length},multiply:function(t){for(var e=new Array(this.getLength()+t.getLength()-1),i=0;i<this.getLength();i++)for(var r=0;r<t.getLength();r++)e[i+r]^=D.gexp(D.glog(this.get(i))+D.glog(t.get(r)));return new k(e,0)},mod:function(t){if(this.getLength()-t.getLength()<0)return this;for(var e=D.glog(this.get(0))-D.glog(t.get(0)),i=new Array(this.getLength()),r=0;r<this.getLength();r++)i[r]=this.get(r);for(var n=0;n<t.getLength();n++)i[n]^=D.gexp(D.glog(t.get(n))+e);return new k(i,0).mod(t)}};q.exports=k});var tt=m((It,j)=>{j.exports={PATTERN000:0,PATTERN001:1,PATTERN010:2,PATTERN011:3,PATTERN100:4,PATTERN101:5,PATTERN110:6,PATTERN111:7}});var nt=m((St,rt)=>{var d=K(),et=U(),yt=G(),A=tt(),c={PATTERN_POSITION_TABLE:[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],G15:1335,G18:7973,G15_MASK:21522,getBCHTypeInfo:function(t){for(var e=t<<10;c.getBCHDigit(e)-c.getBCHDigit(c.G15)>=0;)e^=c.G15<<c.getBCHDigit(e)-c.getBCHDigit(c.G15);return(t<<10|e)^c.G15_MASK},getBCHTypeNumber:function(t){for(var e=t<<12;c.getBCHDigit(e)-c.getBCHDigit(c.G18)>=0;)e^=c.G18<<c.getBCHDigit(e)-c.getBCHDigit(c.G18);return t<<12|e},getBCHDigit:function(t){for(var e=0;t!==0;)e++,t>>>=1;return e},getPatternPosition:function(t){return c.PATTERN_POSITION_TABLE[t-1]},getMask:function(t,e,i){switch(t){case A.PATTERN000:return(e+i)%2===0;case A.PATTERN001:return e%2===0;case A.PATTERN010:return i%3===0;case A.PATTERN011:return(e+i)%3===0;case A.PATTERN100:return(Math.floor(e/2)+Math.floor(i/3))%2===0;case A.PATTERN101:return e*i%2+e*i%3===0;case A.PATTERN110:return(e*i%2+e*i%3)%2===0;case A.PATTERN111:return(e*i%3+(e+i)%2)%2===0;default:throw new Error("bad maskPattern:"+t)}},getErrorCorrectPolynomial:function(t){for(var e=new et([1],0),i=0;i<t;i++)e=e.multiply(new et([1,yt.gexp(i)],0));return e},getLengthInBits:function(t,e){if(1<=e&&e<10)switch(t){case d.MODE_NUMBER:return 10;case d.MODE_ALPHA_NUM:return 9;case d.MODE_8BIT_BYTE:return 8;case d.MODE_KANJI:return 8;default:throw new Error("mode:"+t)}else if(e<27)switch(t){case d.MODE_NUMBER:return 12;case d.MODE_ALPHA_NUM:return 11;case d.MODE_8BIT_BYTE:return 16;case d.MODE_KANJI:return 10;default:throw new Error("mode:"+t)}else if(e<41)switch(t){case d.MODE_NUMBER:return 14;case d.MODE_ALPHA_NUM:return 13;case d.MODE_8BIT_BYTE:return 16;case d.MODE_KANJI:return 12;default:throw new Error("mode:"+t)}else throw new Error("type:"+e)},getLostPoint:function(t){var e=t.getModuleCount(),i=0,r=0,n=0;for(r=0;r<e;r++)for(n=0;n<e;n++){for(var o=0,a=t.isDark(r,n),s=-1;s<=1;s++)if(!(r+s<0||e<=r+s))for(var u=-1;u<=1;u++)n+u<0||e<=n+u||s===0&&u===0||a===t.isDark(r+s,n+u)&&o++;o>5&&(i+=3+o-5)}for(r=0;r<e-1;r++)for(n=0;n<e-1;n++){var f=0;t.isDark(r,n)&&f++,t.isDark(r+1,n)&&f++,t.isDark(r,n+1)&&f++,t.isDark(r+1,n+1)&&f++,(f===0||f===4)&&(i+=3)}for(r=0;r<e;r++)for(n=0;n<e-6;n++)t.isDark(r,n)&&!t.isDark(r,n+1)&&t.isDark(r,n+2)&&t.isDark(r,n+3)&&t.isDark(r,n+4)&&!t.isDark(r,n+5)&&t.isDark(r,n+6)&&(i+=40);for(n=0;n<e;n++)for(r=0;r<e-6;r++)t.isDark(r,n)&&!t.isDark(r+1,n)&&t.isDark(r+2,n)&&t.isDark(r+3,n)&&t.isDark(r+4,n)&&!t.isDark(r+5,n)&&t.isDark(r+6,n)&&(i+=40);var v=0;for(n=0;n<e;n++)for(r=0;r<e;r++)t.isDark(r,n)&&v++;var y=Math.abs(100*v/e/e-50)/5;return i+=y*10,i}};rt.exports=c});var at=m((Ht,it)=>{it.exports={L:1,M:0,Q:3,H:2}});var st=m((Qt,ot)=>{var N=at();function w(t,e){this.totalCount=t,this.dataCount=e}w.RS_BLOCK_TABLE=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]];w.getRSBlocks=function(t,e){var i=w.getRsBlockTable(t,e);if(i===void 0)throw new Error("bad rs block @ typeNumber:"+t+"/errorCorrectLevel:"+e);for(var r=i.length/3,n=[],o=0;o<r;o++)for(var a=i[o*3+0],s=i[o*3+1],u=i[o*3+2],f=0;f<a;f++)n.push(new w(s,u));return n};w.getRsBlockTable=function(t,e){switch(e){case N.L:return w.RS_BLOCK_TABLE[(t-1)*4+0];case N.M:return w.RS_BLOCK_TABLE[(t-1)*4+1];case N.Q:return w.RS_BLOCK_TABLE[(t-1)*4+2];case N.H:return w.RS_BLOCK_TABLE[(t-1)*4+3];default:return}};ot.exports=w});var lt=m((Kt,ft)=>{function ut(){this.buffer=[],this.length=0}ut.prototype={get:function(t){var e=Math.floor(t/8);return(this.buffer[e]>>>7-t%8&1)==1},put:function(t,e){for(var i=0;i<e;i++)this.putBit((t>>>e-i-1&1)==1)},getLengthInBits:function(){return this.length},putBit:function(t){var e=Math.floor(this.length/8);this.buffer.length<=e&&this.buffer.push(0),t&&(this.buffer[e]|=128>>>this.length%8),this.length++}};ft.exports=ut});var vt=m((Gt,gt)=>{var Et=Z(),B=nt(),wt=U(),ht=st(),ct=lt();function T(t,e){this.typeNumber=t,this.errorCorrectLevel=e,this.modules=null,this.moduleCount=0,this.dataCache=null,this.dataList=[]}T.prototype={addData:function(t){var e=new Et(t);this.dataList.push(e),this.dataCache=null},isDark:function(t,e){if(t<0||this.moduleCount<=t||e<0||this.moduleCount<=e)throw new Error(t+","+e);return this.modules[t][e]},getModuleCount:function(){return this.moduleCount},make:function(){if(this.typeNumber<1){var t=1;for(t=1;t<40;t++){for(var e=ht.getRSBlocks(t,this.errorCorrectLevel),i=new ct,r=0,n=0;n<e.length;n++)r+=e[n].dataCount;for(var o=0;o<this.dataList.length;o++){var a=this.dataList[o];i.put(a.mode,4),i.put(a.getLength(),B.getLengthInBits(a.mode,t)),a.write(i)}if(i.getLengthInBits()<=r*8)break}this.typeNumber=t}this.makeImpl(!1,this.getBestMaskPattern())},makeImpl:function(t,e){this.moduleCount=this.typeNumber*4+17,this.modules=new Array(this.moduleCount);for(var i=0;i<this.moduleCount;i++){this.modules[i]=new Array(this.moduleCount);for(var r=0;r<this.moduleCount;r++)this.modules[i][r]=null}this.setupPositionProbePattern(0,0),this.setupPositionProbePattern(this.moduleCount-7,0),this.setupPositionProbePattern(0,this.moduleCount-7),this.setupPositionAdjustPattern(),this.setupTimingPattern(),this.setupTypeInfo(t,e),this.typeNumber>=7&&this.setupTypeNumber(t),this.dataCache===null&&(this.dataCache=T.createData(this.typeNumber,this.errorCorrectLevel,this.dataList)),this.mapData(this.dataCache,e)},setupPositionProbePattern:function(t,e){for(var i=-1;i<=7;i++)if(!(t+i<=-1||this.moduleCount<=t+i))for(var r=-1;r<=7;r++)e+r<=-1||this.moduleCount<=e+r||(0<=i&&i<=6&&(r===0||r===6)||0<=r&&r<=6&&(i===0||i===6)||2<=i&&i<=4&&2<=r&&r<=4?this.modules[t+i][e+r]=!0:this.modules[t+i][e+r]=!1)},getBestMaskPattern:function(){for(var t=0,e=0,i=0;i<8;i++){this.makeImpl(!0,i);var r=B.getLostPoint(this);(i===0||t>r)&&(t=r,e=i)}return e},createMovieClip:function(t,e,i){var r=t.createEmptyMovieClip(e,i),n=1;this.make();for(var o=0;o<this.modules.length;o++)for(var a=o*n,s=0;s<this.modules[o].length;s++){var u=s*n,f=this.modules[o][s];f&&(r.beginFill(0,100),r.moveTo(u,a),r.lineTo(u+n,a),r.lineTo(u+n,a+n),r.lineTo(u,a+n),r.endFill())}return r},setupTimingPattern:function(){for(var t=8;t<this.moduleCount-8;t++)this.modules[t][6]===null&&(this.modules[t][6]=t%2===0);for(var e=8;e<this.moduleCount-8;e++)this.modules[6][e]===null&&(this.modules[6][e]=e%2===0)},setupPositionAdjustPattern:function(){for(var t=B.getPatternPosition(this.typeNumber),e=0;e<t.length;e++)for(var i=0;i<t.length;i++){var r=t[e],n=t[i];if(this.modules[r][n]===null)for(var o=-2;o<=2;o++)for(var a=-2;a<=2;a++)Math.abs(o)===2||Math.abs(a)===2||o===0&&a===0?this.modules[r+o][n+a]=!0:this.modules[r+o][n+a]=!1}},setupTypeNumber:function(t){for(var e=B.getBCHTypeNumber(this.typeNumber),i,r=0;r<18;r++)i=!t&&(e>>r&1)===1,this.modules[Math.floor(r/3)][r%3+this.moduleCount-8-3]=i;for(var n=0;n<18;n++)i=!t&&(e>>n&1)===1,this.modules[n%3+this.moduleCount-8-3][Math.floor(n/3)]=i},setupTypeInfo:function(t,e){for(var i=this.errorCorrectLevel<<3|e,r=B.getBCHTypeInfo(i),n,o=0;o<15;o++)n=!t&&(r>>o&1)===1,o<6?this.modules[o][8]=n:o<8?this.modules[o+1][8]=n:this.modules[this.moduleCount-15+o][8]=n;for(var a=0;a<15;a++)n=!t&&(r>>a&1)===1,a<8?this.modules[8][this.moduleCount-a-1]=n:a<9?this.modules[8][15-a-1+1]=n:this.modules[8][15-a-1]=n;this.modules[this.moduleCount-8][8]=!t},mapData:function(t,e){for(var i=-1,r=this.moduleCount-1,n=7,o=0,a=this.moduleCount-1;a>0;a-=2)for(a===6&&a--;;){for(var s=0;s<2;s++)if(this.modules[r][a-s]===null){var u=!1;o<t.length&&(u=(t[o]>>>n&1)===1);var f=B.getMask(e,r,a-s);f&&(u=!u),this.modules[r][a-s]=u,n--,n===-1&&(o++,n=7)}if(r+=i,r<0||this.moduleCount<=r){r-=i,i=-i;break}}}};T.PAD0=236;T.PAD1=17;T.createData=function(t,e,i){for(var r=ht.getRSBlocks(t,e),n=new ct,o=0;o<i.length;o++){var a=i[o];n.put(a.mode,4),n.put(a.getLength(),B.getLengthInBits(a.mode,t)),a.write(n)}for(var s=0,u=0;u<r.length;u++)s+=r[u].dataCount;if(n.getLengthInBits()>s*8)throw new Error("code length overflow. ("+n.getLengthInBits()+">"+s*8+")");for(n.getLengthInBits()+4<=s*8&&n.put(0,4);n.getLengthInBits()%8!==0;)n.putBit(!1);for(;!(n.getLengthInBits()>=s*8||(n.put(T.PAD0,8),n.getLengthInBits()>=s*8));)n.put(T.PAD1,8);return T.createBytes(n,r)};T.createBytes=function(t,e){for(var i=0,r=0,n=0,o=new Array(e.length),a=new Array(e.length),s=0;s<e.length;s++){var u=e[s].dataCount,f=e[s].totalCount-u;r=Math.max(r,u),n=Math.max(n,f),o[s]=new Array(u);for(var v=0;v<o[s].length;v++)o[s][v]=255&t.buffer[v+i];i+=u;var y=B.getErrorCorrectPolynomial(f),h=new wt(o[s],y.getLength()-1),E=h.mod(y);a[s]=new Array(y.getLength()-1);for(var g=0;g<a[s].length;g++){var P=g+E.getLength()-a[s].length;a[s][g]=P>=0?E.get(P):0}}for(var F=0,H=0;H<e.length;H++)F+=e[H].totalCount;for(var Q=new Array(F),Y=0,M=0;M<r;M++)for(var R=0;R<e.length;R++)M<o[R].length&&(Q[Y++]=o[R][M]);for(var b=0;b<n;b++)for(var _=0;_<e.length;_++)b<a[_].length&&(Q[Y++]=a[_][b]);return Q};gt.exports=T});var Rt=m((Ut,mt)=>{var Tt=vt(),At="https://marucity-sync.vercel.app/api/sync",dt="0123456789ABCDEFGHJKMNPQRSTVWXYZ",O=new TextEncoder,Bt=new TextDecoder("utf-8",{fatal:!0}),C=t=>crypto.getRandomValues(new Uint8Array(t)),S=t=>Array.from(new Uint8Array(t),e=>e.toString(16).padStart(2,"0")).join(""),L=t=>{throw Object.assign(Error("City sync"),{code:t})},I=(t,e)=>JSON.stringify(t)===JSON.stringify(e),J=t=>JSON.parse(JSON.stringify(t));function X(t){let e=String(t).toUpperCase().replace(/[\s-]/g,"").replace(/O/g,"0").replace(/[IL]/g,"1");return(e.length!==20||[...e].some(i=>!dt.includes(i)))&&L("code"),e}function Lt(t,e){let i=new Tt(0,0);i.addData("https://nanggom0909-cell.github.io/marucity-web/#pair="+X(e)),i.make();let r=i.getModuleCount(),n=8;t.width=t.height=(r+8)*n;let o=t.getContext("2d");o.fillStyle="#ffffff",o.fillRect(0,0,t.width,t.height),o.fillStyle="#071e2b";for(let a=0;a<r;a++)for(let s=0;s<r;s++)i.isDark(a,s)&&o.fillRect((s+4)*n,(a+4)*n,n,n)}async function x(t,e){let i=await crypto.subtle.importKey("raw",O.encode(t),"HKDF",!1,["deriveBits","deriveKey"]),r=a=>({name:"HKDF",hash:"SHA-256",salt:O.encode("marucity.1"),info:O.encode(e+"/"+a)}),n=S(await crypto.subtle.deriveBits(r("access"),i,256)),o=await crypto.subtle.deriveKey(r("box"),i,{name:"AES-GCM",length:256},!1,["encrypt","decrypt"]);return{auth:n,async seal(a){let s=C(12),u=O.encode(JSON.stringify(a));u.length>97700&&L("size");let f=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv:s},o,u));return btoa(Array.from([...s,...f],v=>String.fromCharCode(v)).join(""))},async open(a){try{let s=Uint8Array.from(atob(a),u=>u.charCodeAt(0));return JSON.parse(Bt.decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:s.slice(0,12)},o,s.slice(12))))}catch{L("invalid")}}}}async function Pt(t){let e=JSON.stringify(t),i=new AbortController,r=setTimeout(()=>i.abort(),16500);try{let n=await fetch(At,{method:"POST",mode:"cors",credentials:"omit",redirect:"error",cache:"no-store",headers:{"Content-Type":"text/plain;charset=UTF-8"},body:e,referrerPolicy:"no-referrer",signal:i.signal,keepalive:e.length<62e3});n.ok||L(n.status);let o=await n.json();return!o?.removed&&(!o?.rev||!Number.isFinite(o.at))&&L("invalid"),o}finally{clearTimeout(r)}}var Dt=t=>t?.format==="maru-link-1"&&/^[0-9a-f]{64}$/.test(t.secret)&&typeof t.rev=="string"&&!!t.rev;function Ct(t,e=Pt){let i=async a=>x(a,"city"),r=a=>(t(a)||L("invalid"),a);async function n(a){let s=await i(a),u=await e({op:"read",auth:s.auth}),f=await s.open(u.box);return(f.v!==1||typeof f.id!="string")&&L("invalid"),{format:"maru-link-1",secret:a,rev:u.rev,at:u.at,city:r(f.city),id:f.id,dirty:!1}}async function o(a,s,u,f){let v=await i(a),y=await v.seal({v:1,city:r(s),id:f}),h=await e({op:u?"save":"init",auth:v.auth,rev:u,box:y});return{format:"maru-link-1",secret:a,city:s,id:f,at:h.at,rev:h.rev,dirty:!1}}return{create:a=>o(S(C(32)),J(a),null,S(C(16))),read:n,async invite(a){let s=Array.from(C(20),f=>dt[f&31]).join(""),u=await x(s,"ticket");return await e({op:"invite",auth:u.auth,box:await u.seal({secret:a,v:1})}),s},async claim(a){let s=await x(X(a),"ticket"),u=await e({op:"claim",auth:s.auth}),f=await s.open(u.box);return(f.v!==1||!/^[0-9a-f]{64}$/.test(f.secret))&&L("invalid"),n(f.secret)},async remove(a){let s=await i(a.secret);await e({op:"remove",auth:s.auth,rev:a.rev})},upload:o}}function Mt(t,e,i){let r=e,n=null,o=null;function a(h){i(h),r=h}function s(h){!r||I(r.city,h)||a({...r,city:J(h),dirty:!0,edited:Date.now()})}function u(h){a(h),n=null}async function f(h=r.rev){let E=r.city,g=S(C(16));a({...r,pending:g});let P=await t.upload(r.secret,E,h,g);a({...P,city:r.city,dirty:!I(E,r.city),edited:r.edited}),n=null}async function v(h,E){if(r){if(E&&n){await f(n.rev);return}if(h||n||r.pending){let g=await t.read(r.secret);if(g.rev!==r.rev){if(I(g.city,r.city)){u(g);return}if(r.pending&&g.id===r.pending)a({...g,city:r.city,dirty:!0,edited:r.edited}),n=null;else{n=g;return}}else n=null}r.dirty&&await f()}}function y(h=!1,E=!1){if(o)return o.then(()=>y(h,E));if(!r)return Promise.resolve();let g=r.secret;return o=v(h,E).catch(async P=>{if(P.code!==409)throw P;n=await t.read(g),I(n.city,r.city)&&u(n)}).finally(()=>{o=null}),o}return{save:s,sync:y,adopt:u,get record(){return r},get conflict(){return n},get busy(){return!!o}}}mt.exports={draw:Lt,makeClient:Ct,makeSession:Mt,formatCode:X,isLink:Dt,copy:J}});return Rt();})();
 </script><script>'use strict';
 (()=>{
 const $=id=>document.getElementById(id),{key,types,land}=City;
@@ -6076,7 +6097,13 @@ const input=$('world'),modal=$('modal'),demo=typeof location!=='undefined'&&new 
 const query27=new URLSearchParams(typeof location!=='undefined'?location.search:'');
 const bay27=query27.get('bay')==='gull'?9:query27.get('bay')==='boat'?8:0;
 const showcase=!!bay27||query27.get('flight')==='1';
-const storage=showcase?'maru-flight-27':demo?'maru-city-demo-27':'maru-city-web-v2.7';
+const storage=showcase?'maru-flight-27':demo?'maru-city-demo-27':'maru-city-web-v2.8';
+let devices=null,linkedSave=null,observed=null,damaged=false;
+function persist(value){
+ const raw=JSON.stringify(value);
+ if(!demo&&!showcase&&(damaged||localStorage.getItem(storage)!==observed))throw Object.assign(Error('stale'),{code:'stale'});
+ localStorage.setItem(storage,raw);observed=raw;stored=true;
+}
 const levels=['자동','절전','표준','고화질'];let quality=0;
 let preset=0,photoLight=0;
 const icons={
@@ -6124,17 +6151,26 @@ function valid(a){
 }
 function migrate(a){if(a.version===1)Object.assign(a,{elapsed:0,reserveMonths:0});if(a.version<3)Object.assign(a,{version:3,civic:City.civicStart()});return a}
 try{
-  const older=demo||showcase?[]:['maru-city-web-v2.6','maru-city-web-v2.5','maru-city-web-v2.4','maru-city-web-v2.3','maru-city-web-v2.2','maru-city-web-v2.1','maru-city-web-v2'];
+  observed=localStorage.getItem(storage);
+  const older=demo||showcase?[]:['maru-city-web-v2.7','maru-city-web-v2.6','maru-city-web-v2.5','maru-city-web-v2.4','maru-city-web-v2.3','maru-city-web-v2.2','maru-city-web-v2.1','maru-city-web-v2'];
   for(const k of [storage,...older]){
-    try{const d=JSON.parse(localStorage.getItem(k));if(valid(d)){s=migrate(d);break}}catch{}
+    try{
+      const d=JSON.parse(localStorage.getItem(k));
+      if(k===storage&&d?.format==='maru-link-1'&&!demo&&!showcase){
+        if(!window.MaruCloud?.isLink(d)||!valid(d.city))throw Error();
+        linkedSave=d;s=migrate(window.MaruCloud.copy(d.city));break;
+      }
+      if(valid(d)){s=migrate(d);break}
+      if(d&&k===storage)damaged=true;
+    }catch{if(k===storage)damaged=true}
   }
-  const option=name=>localStorage.getItem(storage+name)??(demo||showcase?null:localStorage.getItem('maru-city-web-v2.6'+name)??localStorage.getItem('maru-city-web-v2.5'+name)??localStorage.getItem('maru-city-web-v2.4'+name)??localStorage.getItem('maru-city-web-v2.3'+name)??localStorage.getItem('maru-city-web-v2.2'+name)??localStorage.getItem('maru-city-web-v2.1'+name)??localStorage.getItem('maru-city-web-v2'+name));
+  const option=name=>localStorage.getItem(storage+name)??(demo||showcase?null:localStorage.getItem('maru-city-web-v2.7'+name)??localStorage.getItem('maru-city-web-v2.6'+name)??localStorage.getItem('maru-city-web-v2.5'+name)??localStorage.getItem('maru-city-web-v2.4'+name)??localStorage.getItem('maru-city-web-v2.3'+name)??localStorage.getItem('maru-city-web-v2.2'+name)??localStorage.getItem('maru-city-web-v2.1'+name)??localStorage.getItem('maru-city-web-v2'+name));
   flat=option('-flat')==='1';enabled=option('-sound')!=='0';
   const value=Number(option('-lighting'));
   const qualityOption=Number(option('-quality'));if(levels[qualityOption])quality=qualityOption;
   if(Number.isInteger(value)&&City.lightModes[value])preset=value;
 }catch{}
-const hasSave=!!s;
+let hasSave=!!s;
 if(!s){
   s=City.start(false,demo?'체험 도시':'마루시');
   if(demo){
@@ -6228,8 +6264,8 @@ function beep(f=490,d=.085,n=.035){
 function tell(t,d=2300){clearTimeout(timer);$('toast').textContent=t;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,d)}
 function save(){
  if(opening||showcase)return;
- try{localStorage.setItem(storage,JSON.stringify(s));stored=true}
- catch{if(stored)tell('자동 저장을 사용할 수 없어요. 설정에서 파일로 저장하세요.',4600);stored=false}
+ try{if(devices?.linked)devices.save();else persist(s);stored=true}
+ catch(e){if(e.code==='stale'&&devices)devices.stale();else if(stored)tell('자동 저장을 사용할 수 없어요. 설정에서 파일로 저장하세요.',4600);stored=false}
 }
 let dateIcon='';
 function syncIcon(){
@@ -6266,7 +6302,7 @@ const row=(n,v,c='')=>'<div class="row"><span>'+n+'</span><b class="'+c+'">'+v+'
 const desc=t=>'<p>'+t+'</p>';
 const pair=(a,b)=>'<div class="pair">'+a+b+'</div>';
 $('close').onclick=close;
-modal.addEventListener('click',e=>{if(e.target===modal){const b=modal.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)close()}});
+modal.addEventListener('click',e=>{if(!$('close').disabled&&e.target===modal){const b=modal.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)close()}});
 const monthName=i=>(2027+Math.floor(i/12))+'년 '+(1+i%12)+'월';
 function civicDisplay(){
  const tr=m.traffic,cs=Object.values(s.civic.cases),count=cs.filter(c=>c.open).length,rewards=cs.filter(c=>!c.open&&!c.paid).length;
@@ -6461,7 +6497,8 @@ function help(){
  '<h3>예산과 시간</h3>'+desc('자금 표시를 누르면 세율을 조정할 수 있어요. 보통 속도에서 12초가 한 달입니다. 메뉴를 열거나 화면을 떠나면 시간이 멈춥니다. 임무 보상은 왼쪽 깃발에서 받으세요.')+
  '<p class="note">키보드  1~8 도구 · 방향키 이동 · Q/E 회전 · Space 일시 정지 · Esc 취소 · Z 되돌리기</p>'+btn('ok','시작하기','primary'),{ok:close})
 }
-function replace(a){
+function replace(a,detached=false){
+ if(devices?.linked&&!detached)return devices.separate(a);
  try{localStorage.setItem(storage+'-before',JSON.stringify(s))}catch{}
  if(opening)leaveIntro();
  s=migrate(a);history=[];View.overlay=false;$('layers').classList.remove('on');View.center();choose('hand');update();close();tell('도시를 불러왔어요')
@@ -6471,18 +6508,18 @@ function confirmNew(blank){
 }
 function settings(){
  let old=null;try{old=JSON.parse(localStorage.getItem(storage+'-before'))}catch{}
- menu('게임 설정',btn('guide','시장 안내서','primary')+
+ menu('게임 설정',(devices?devices.settings():'')+btn('guide','시장 안내서',devices?'':'primary')+
  pair(btn('sound','효과음 '+(enabled?'켜짐':'꺼짐')),btn('graphics',View.is3D?'2D로 전환':'3D로 전환'))+
  (View.is3D?'<h3>3D 그래픽</h3><div class="lighting quality">'+levels.map((label,i)=>btn('quality'+i,label,quality===i?'primary':'')).join('')+'</div>'+
  '<p class="note">현재 '+levels[View.level||2]+' · 변경하면 도시를 저장하고 다시 시작해요. 휴대폰에서는 절전을 권장해요.</p>':'')+
  '<h3>시간대</h3><div class="lighting">'+City.lightModes.map((label,i)=>btn('light'+i,label,preset===i?'primary':'')).join('')+'</div>'+
  '<p class="note">자동으로 두면 세 달마다 낮과 밤이 한 번 바뀝니다. 시청에서 시간대별 시민의 하루를 살펴보세요.</p>'+
- '<h3>게임 저장</h3><p class="note">'+(stored?'이 브라우저에 자동으로 저장됩니다. 기기를 바꿀 때는 저장 파일을 옮겨 주세요.':'브라우저 저장 공간이 부족합니다. 파일로 저장하세요.')+'</p>'+
+ '<h3>게임 저장</h3><p class="note">'+(stored?(devices?.linked?'이 기기에 먼저 저장하고 변경 사항을 동기화합니다.':'이 브라우저에 자동 저장됩니다.'):'브라우저 저장 공간이 부족합니다. 파일로 저장하세요.')+'</p>'+
  pair(btn('export','파일로 저장'),btn('import','불러오기'))+
- '<p class="note">'+(demo?'체험 도시는 내 도시와 별도로 저장됩니다.':'웹 2.0~2.6에서 저장한 도시를 불러올 수 있어요. 이전 버전의 자동 저장은 그대로 남습니다.')+'</p>'+
+ '<p class="note">'+(demo?'체험 도시는 내 도시와 별도로 저장됩니다.':'웹 2.0~2.7에서 저장한 도시를 불러올 수 있어요. 이전 버전의 자동 저장은 그대로 남습니다.')+'</p>'+
  (valid(old)?btn('restore','이전 도시 복구'):'')+'<h3>새 도시</h3>'+pair(btn('village','해안 마을'),btn('blank','빈 땅'))+
- '<p class="note">마루시티 2.7 · 웹 · 해솔만 이야기 · '+(View.is3D?'3D':'2D')+'</p>',
- {guide:help,sound:()=>{enabled=!enabled;try{localStorage.setItem(storage+'-sound',enabled?'1':'0')}catch{}beep();settings()},
+ '<p class="note">마루시티 2.8 · 웹 · 해솔만 이야기 · '+(View.is3D?'3D':'2D')+'</p>',
+ {...(devices?devices.controls():{}),guide:help,sound:()=>{enabled=!enabled;try{localStorage.setItem(storage+'-sound',enabled?'1':'0')}catch{}beep();settings()},
  graphics:()=>{try{save();if(!stored)return;localStorage.setItem(storage+'-flat',View.is3D?'1':'0');location.reload()}catch{tell('브라우저 저장 권한을 확인하세요')}},
  ...(View.is3D?Object.fromEntries(levels.map((_,i)=>['quality'+i,()=>{
    if(quality===i)return;
@@ -6492,7 +6529,7 @@ function settings(){
    preset=i;View.mode?.(preset);try{localStorage.setItem(storage+'-lighting',String(i))}catch{}
    close();tell('시간대 · '+label);
  }])) ,
- export:()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(s)],{type:'application/json'}));a.download='MaruCity-2.7.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)},
+ export:()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(s)],{type:'application/json'}));a.download='MaruCity-2.8.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)},
  import:()=>$('loadFile').click(),village:()=>confirmNew(false),blank:()=>confirmNew(true),...(valid(old)?{restore:()=>replace(old)}:{})})
 }
 $('loadFile').onchange=async e=>{
@@ -6764,8 +6801,8 @@ window.addEventListener('keydown',e=>{
  if(k.startsWith('Arrow')){e.preventDefault();View.pan(k==='ArrowLeft'?40:k==='ArrowRight'?-40:0,k==='ArrowUp'?40:k==='ArrowDown'?-40:0)}
 });
 window.addEventListener('resize',()=>{View.resize();if(!opening)civicDisplay()});
-window.addEventListener('pagehide',save);
-document.addEventListener('visibilitychange',()=>{prev=performance.now();if(document.hidden)save()});
+window.addEventListener('pagehide',()=>{save();devices?.hidden()});
+document.addEventListener('visibilitychange',()=>{prev=performance.now();if(document.hidden){save();devices?.hidden()}else devices?.resume()});
 canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();save();tell('그래픽 연결을 복구하고 있어요',3500)});
 canvas.addEventListener('webglcontextrestored',()=>location.reload());
 function frame(t){
@@ -6808,7 +6845,7 @@ function frame(t){
    photoPending=false;
    canvas.toBlob(blob=>{
      if(!blob)return tell('사진을 저장하지 못했어요');
-     let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='MaruCity-2.7-'+(previewAge<0?2027+Math.floor(s.month/12):City.eras[previewAge].year)+'-'+City.seasons[season24]+'-'+City.lighting(s,photoLight,clock24).label+'-'+(angle24===8?'Boat-':angle24===9?'Gull-':'')+Date.now()+'.png';
+     let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='MaruCity-2.8-'+(previewAge<0?2027+Math.floor(s.month/12):City.eras[previewAge].year)+'-'+City.seasons[season24]+'-'+City.lighting(s,photoLight,clock24).label+'-'+(angle24===8?'Boat-':angle24===9?'Gull-':'')+Date.now()+'.png';
      a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
    },'image/png')
  }
@@ -6825,6 +6862,272 @@ function begin(){
  leaveIntro();choose('hand');update();
  if(fail)tell('이 기기에서는 2D 지도로 시작합니다',3000)
 }
+// ---- Cross-device saves. Never installed in the demo or camera-only cities. ----
+function installDevices(api){
+ const client=api.makeClient(city=>city?.version===3&&valid(city));
+ const recordKey=storage+'-recovery',archive=()=>{
+   try{return (JSON.parse(localStorage.getItem(recordKey))||[]).filter(item=>valid(item.city)).slice(0,3)}catch{return []}
+ };
+ let session=api.makeSession(client,linkedSave,persist),busy=false,stopped=false,offline=false,waiting=false;
+ let inviteTimer=null;
+ const linked=()=>!!session.record;
+ const labelTime=t=>new Date(t).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
+ const escapeText=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+ const note=t=>'<p class="note">'+t+'</p>';
+ const card=(title,c,t)=>'<div class="device28"><small>'+title+(t?' · '+labelTime(t):'')+'</small><strong>'+escapeText(c.name)+' · '+monthName(c.month)+'</strong><span>인구 '+fmt(c.pop)+'명　예산 '+fmt(c.funds)+'원</span></div>';
+ const status=()=>!linked()?'기기 연결':stopped?'다른 탭 확인':session.conflict?'저장본 비교':offline?'저장 대기':session.busy?'저장 중':session.record.dirty?'동기화 대기':'연결됨';
+ const updateTitle=()=>{
+   $('linkLabel28').textContent=status();
+   $('link28').setAttribute('aria-pressed',String(linked()));
+   if(opening&&hasSave){
+     $('new23').textContent='새 도시';$('enterTitle').textContent='이어하기';
+     $('tag23').textContent=s.name+'　·　'+monthName(s.month)+'\n인구 '+fmt(s.pop)+'명　·　'+City.eras[City.era(s)].name;
+   }
+ };
+ function ensureCurrent(){
+   if(stopped||damaged||localStorage.getItem(storage)!==observed)throw Object.assign(Error(),{code:'stale'});
+ }
+ function backup(city,reason){
+   const rows=archive().filter(x=>JSON.stringify(x.city)!==JSON.stringify(city));
+   localStorage.setItem(recordKey,JSON.stringify([{city,at:Date.now(),reason},...rows].slice(0,3)));
+ }
+ function download(city){
+   const a=document.createElement('a');
+   a.href=URL.createObjectURL(new Blob([JSON.stringify(city)],{type:'application/json'}));
+   a.download='MaruCity-'+monthName(city.month).replace(' ','-')+'.json';a.click();
+   setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+ }
+ function showArchive(){
+   const h={back:home};
+   const rows=archive().map(({reason,city,at},i)=>{
+     h['copyCity'+i]=()=>download(city);
+     return card(escapeText(reason),city,at)+btn('copyCity'+i,'이 도시를 파일로 저장');
+   });
+   menu('도시 백업',note('최근 3개를 이 브라우저에 보관합니다. 파일로 저장한 뒤 시작 화면에서 불러올 수 있어요.')+rows.join('')+btn('back','돌아가기'),h);
+ }
+ function stale(){
+   if(stopped&&modal.open&&$('reload28'))return;
+   stopped=true;rate=0;updateTitle();
+   menu(damaged?'저장본 확인 필요':'다른 탭에서 변경됨',
+     desc(damaged?'읽을 수 없는 저장본이 있어 자동 저장을 중단했어요. 원래 저장본은 그대로 두었습니다.':'다른 탭의 저장본을 보호하기 위해 이 화면의 저장을 멈췄어요. 여기서 진행한 내용은 파일로 보관할 수 있어요.')+
+     btn('export28','현재 화면을 파일로 저장')+btn('reload28','다시 열기','primary'),{export28:()=>download(s),reload28:()=>location.reload()});
+ }
+ function problem(e,again,local){
+   if(e?.code==='stale'||stopped||damaged)return stale();
+   const code=e?.code;
+   const descs={code:'영문과 숫자로 된 20자 연결 코드를 확인해 주세요.',invalid:'저장본을 확인할 수 없어 이 기기의 도시를 유지했어요.',size:'이 도시는 동기화 용량을 넘었어요. 파일로 저장해 주세요.',
+    404:linked()?'클라우드에 도시가 없어요. 기기 연결을 해제해도 이 도시가 남습니다.':'코드를 찾을 수 없어요. 이미 사용했거나 잘못 입력했다면 새 코드를 받아 주세요.',
+    410:'코드가 만료됐어요. 다른 기기에서 새로 발급해 주세요.',409:'다른 기기에서 변경했거나 이미 쓴 코드예요. 다시 확인해 주세요.',
+    429:'잠시 요청이 많아요. 1분 후 다시 시도해 주세요.',413:'클라우드 저장 크기를 초과했어요. 파일로 저장해 주세요.'};
+   const text=descs[code]||(/Quota|Security/.test(e?.name||'')?'브라우저 저장 공간과 사이트 데이터 허용 설정을 확인해 주세요.':'서버에 연결할 수 없어요. 기기에 남은 도시는 인터넷이 연결되면 다시 확인할 수 있습니다.');
+   menu('연결 확인',desc(text)+btn('retry28','다시 시도','primary')+(local?btn('local28','이 기기에서 계속하기'):'')+btn('back28','기기 연결로 돌아가기'),
+    {retry28:again,back28:home,...(local?{local28:()=>{close();local()}}:{})});
+ }
+ async function run(label,task,again,local){
+   if(busy)return;
+   if(stopped||damaged)return stale();
+   busy=true;$('close').disabled=true;
+   menu(label,desc('저장본을 확인하고 있어요. 잠시만 기다려 주세요.'));
+   try{
+     ensureCurrent();
+     if(session.busy)await session.sync();
+     ensureCurrent();
+     await task();offline=false;
+   }catch(e){offline=true;problem(e,again||home,local)}
+   finally{busy=false;$('close').disabled=false;updateTitle()}
+ }
+ modal.addEventListener('cancel',e=>{if(busy||stopped)e.preventDefault()});
+ modal.addEventListener('close',()=>{if(waiting&&!opening)speed(0);waiting=false;if(inviteTimer)clearInterval(inviteTimer);inviteTimer=null});
+ function snapshot(){
+   if(!opening&&linked()){
+     ensureCurrent();
+     session.save(s);
+   }
+ }
+ function apply(remote,reason){
+   ensureCurrent();
+   if((hasSave||!opening)&&JSON.stringify(remote.city)!==JSON.stringify(s))backup(s,reason);
+   session.adopt(remote);s=api.copy(remote.city);history=[];hasSave=true;offline=false;
+   if(!opening){
+     if(photoMode)lens(-1);
+     View.overlay=false;$('layers').classList.remove('on');View.center();choose('hand');
+     m=City.evaluate(s);View.rebuild(s,m);display();
+   }
+   updateTitle();
+ }
+ function disconnected(){
+   ensureCurrent();persist(s);session=api.makeSession(client,null,persist);
+   offline=false;hasSave=true;updateTitle();
+ }
+ function conflict(done){
+   const remote=session.conflict;
+   if(!remote)return home();
+   menu('두 도시가 달라요',note('양쪽에서 진행했어요. 이어갈 도시를 고르면 다른 쪽은 이 브라우저의 도시 백업에 남습니다.')+
+     card('다른 기기',remote.city,remote.at)+btn('take28','다른 기기 도시로 계속','primary')+
+     card('이 기기',s,session.record.edited)+btn('keep28','이 기기 도시로 계속')+btn('later28','나중에 선택'),{
+       take28:()=>run('도시 불러오기',async()=>{
+         const cur=await client.read(remote.secret);
+         if(cur.rev!==remote.rev){await session.sync(true);return session.conflict?conflict(done):done()}
+         apply(cur,'선택 전 이 기기');return done();
+       },()=>conflict(done)),
+       keep28:()=>run('이 기기 도시 저장',async()=>{
+         backup(remote.city,'선택 전 다른 기기');snapshot();await session.sync(false,true);
+         if(session.conflict)return conflict(done);
+         return done();
+       },()=>conflict(done)),
+       later28:()=>{if(!opening)speed(0);close();tell('동기화가 보류됐어요. 기기 연결에서 다시 선택할 수 있어요.',4500)}
+     });
+ }
+ function check(done,local){
+   run('도시 동기화',async()=>{
+     snapshot();await session.sync(true);
+     ensureCurrent();
+     if(session.conflict){
+       if(session.record.dirty)return conflict(done);
+       apply(session.conflict,'동기화 전 도시');
+     }
+     offline=false;return done();
+   },()=>check(done,local),local);
+ }
+ function finish(){
+   waiting=true;
+   menu('기기 전환 준비 완료',card('클라우드 저장 완료',s,session.record.at)+
+     desc('이제 다른 기기에서 이어하기를 누르세요. 이 창을 열어 두면 도시는 멈춰 있어요.')+
+     btn('invite28','새 기기 연결하기')+btn('continue28','이 기기에서 계속','primary'),{
+       invite28:()=>check(issue),
+       continue28:()=>check(()=>{waiting=false;close()},()=>{waiting=false})
+     });
+ }
+ function transfer(){check(finish)}
+ function issue(){
+   // run() already pauses simulation. Keep a link code out of logs and query strings.
+   return client.invite(session.record.secret).then(code=>{
+     const expires=Date.now()+600000;
+     menu('다른 기기 연결',note('휴대폰 카메라로 QR을 스캔하거나 다른 기기의 기기 연결에서 아래 코드를 입력하세요.')+
+       '<canvas id="qr28" aria-label="한 번만 쓰는 기기 연결 QR"></canvas><code id="code28"></code>'+
+       '<p id="time28" class="syncHelp28"></p>'+note('이 코드를 가진 사람은 내 도시를 변경할 수 있어요. 다른 사람에게 공유하지 마세요.')+
+       pair(btn('renew28','새 코드 받기'),btn('done28','완료','primary')),{renew28:()=>check(issue),done28:()=>{if(opening)close();else finish()}});
+     const cv=$('qr28'),caption=$('time28');
+     $('code28').textContent=code.match(/.{4}/g).join('-');
+     api.draw(cv,code);
+     if(inviteTimer)clearInterval(inviteTimer);
+     const tick=()=>{
+       if($('qr28')!==cv){clearInterval(inviteTimer);return}
+       const left=Math.max(0,Math.ceil((expires-Date.now())/1000));
+       caption.textContent=left?'한 번만 사용 가능 · '+Math.floor(left/60)+':'+String(left%60).padStart(2,'0')+' 남음':'코드가 만료됐어요.';
+       if(!left){clearInterval(inviteTimer);cv.hidden=true;$('code28').textContent=''}
+     };
+     tick();inviteTimer=setInterval(tick,1000);
+   });
+ }
+ function create(){
+   run('이 도시 연결',async()=>{
+     const record=await client.create(s);
+     ensureCurrent();session.adopt(record);hasSave=true;updateTitle();
+     await issue();
+   },()=>linked()?check(issue):create());
+ }
+ function accept(remote){
+   menu('연결할 도시 확인',card('다른 기기',remote.city,remote.at)+
+     ((hasSave||!opening)?card('이 기기',s)+note('지금 이 기기의 도시는 도시 백업에 따로 보관합니다.'):'')+
+     note('연결하면 두 기기에서 같은 도시가 자동으로 저장됩니다.')+pair(btn('no28','취소'),btn('yes28','연결하고 시작','primary')),{
+       no28:home,yes28:()=>run('기기 연결',async()=>{
+         const latest=await client.read(remote.secret);
+         apply(latest,'기기 연결 전 도시');close();if(opening)begin();
+         tell('연결 완료 · '+s.name+'에서 이어갑니다.');
+       },()=>accept(remote))
+     });
+ }
+ function receive(input=''){
+   if(linked())return home();
+   menu('연결 코드 입력',desc('도시가 있는 기기에서 기기 연결을 열고 발급한 20자 코드를 입력하세요.')+
+      '<label for="linkInput28">일회용 연결 코드</label><input id="linkInput28" type="text" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="characters" maxlength="32" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX">'+
+      note('믿을 수 있는 내 기기에서만 연결하세요.')+pair(btn('back28','돌아가기'),btn('claim28','도시 확인','primary')),{
+        back28:home,claim28:()=>{
+          const key=$('linkInput28').value;
+          run('코드 확인',async()=>accept(await client.claim(key)),()=>receive(key));
+        }
+      });
+   const field=$('linkInput28');field.value=input;
+   field.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('claim28').click()}};
+ }
+ function separate(a){
+   menu('따로 플레이할까요?',desc('다른 도시를 시작하면 이 기기의 연결이 해제됩니다. 기존 도시는 클라우드에 마지막으로 저장한 상태로 남아요. 다시 연결하려면 다른 기기가 필요합니다.')+
+     btn('sync28','먼저 동기화하기')+pair(btn('back28','취소'),btn('leave28','연결 해제 후 시작','warning')),{sync28:transfer,back28:close,leave28:()=>{
+       run('연결 해제',async()=>{backup(s,'다른 도시 시작 전');disconnected();replace(a,true)})
+     }});
+ }
+ function manage(){
+   menu('연결 관리',desc('이 기기에서 해제해도 현재 도시는 남아요. 다시 연결하려면 연결된 다른 기기에서 새 코드를 받아야 해요.')+
+     btn('detach28','이 기기 연결 해제')+btn('export28','현재 도시를 파일로 저장')+btn('erase28','클라우드 저장본 삭제','warning')+btn('back28','뒤로'),{
+       detach28:()=>run('연결 해제',async()=>{disconnected();home()}),
+       export28:()=>download(s),back28:home,
+       erase28:()=>menu('클라우드에서 삭제할까요?',desc('모든 기기의 동기화가 중지되고 서버의 저장본이 삭제됩니다. 기기에 저장한 도시는 유지됩니다.')+
+         pair(btn('cancel28','취소'),btn('confirm28','삭제하고 해제','warning')),{cancel28:manage,confirm28:()=>run('연결 해제',async()=>{
+           snapshot();ensureCurrent();await client.remove(session.record);disconnected();home()
+         })})
+     });
+ }
+ function home(){
+   if(stopped||damaged)return stale();
+   const h={...(archive().length?{archive28:showArchive}:{}),...(hasSave||!opening?{export28:()=>download(s)}:{})};
+   const extras=(archive().length?btn('archive28','도시 백업 보기'):'')+(hasSave||!opening?btn('export28','현재 도시를 파일로 저장'):'');
+   if(!window.isSecureContext||!window.crypto?.subtle||location.origin!=='https://nanggom0909-cell.github.io'){
+     menu('기기 연결',desc('공식 게임 주소에서 연결할 수 있어요. 로컬 도시는 파일로 저장한 뒤 공식 주소에서 불러오세요.')+extras+btn('web28','공식 게임 열기','primary'),{...h,web28:()=>window.open('https://nanggom0909-cell.github.io/marucity-web/','_blank','noopener,noreferrer')});return
+   }
+   if(!linked()){
+     menu('기기 연결',card(hasSave||!opening?'이 기기':'처음 시작할 도시',s)+
+       desc('도시가 있는 기기에서 QR을 만들고, 다른 기기에서 한 번만 연결하세요.')+
+       btn('create28','이 도시로 QR 만들기','primary')+btn('input28','다른 기기의 코드 입력')+
+       note('QR을 만들면 도시를 암호화해 클라우드에 저장합니다. 연결은 이 브라우저에 유지돼요. 공용 기기에서는 사용하지 마세요.')+extras,
+       {...h,create28:create,input28:()=>receive()});return
+   }
+   menu('도시 동기화',card('이 기기 · '+status(),s)+note('마지막 동기화 · '+labelTime(session.record.at))+
+     btn('transfer28',session.conflict?'저장본 비교':'저장 후 기기 전환','primary')+btn('invite28','새 기기 연결하기')+
+     note('플레이 중 약 90초마다, 화면을 벗어날 때 저장을 시도합니다. 기기를 바꾸기 전에는 저장 완료를 확인하세요.')+
+     extras+btn('manage28','연결 관리'),{...h,transfer28:transfer,invite28:()=>check(issue),manage28:manage});
+ }
+ async function background(){
+   if(opening||busy||!linked()||stopped||session.busy||session.conflict||!stored)return;
+   try{
+     snapshot();if(!session.record.dirty)return;
+     await session.sync();offline=false;
+     if(session.conflict&&!document.hidden){
+       if(!modal.open)conflict(()=>{close();tell('선택한 도시로 저장했어요.')});
+       else tell('다른 기기의 저장본이 있어요. 설정에서 확인하세요.',4000);
+     }
+   }catch(e){
+     if(e.code==='stale')return stale();
+     if(!offline)tell('이 기기에 저장했어요. 동기화는 다시 시도할게요.',3500);
+     offline=true;
+   }finally{updateTitle()}
+ }
+ function resume(){
+   if(!linked()||busy||opening||document.hidden||stopped)return;
+   if(modal.open&&!waiting)return;
+   if(modal.open&&!$('continue28'))return;
+   check(()=>{if(waiting)finish();else close()},()=>{waiting=false});
+ }
+ $('link28').hidden=false;$('link28').onclick=home;updateTitle();
+ const incoming=location.hash?.startsWith('#pair=')?location.hash.slice(6):'';
+ if(incoming)window.history.replaceState(null,'',location.pathname+location.search);
+ window.addEventListener('storage',e=>{
+   if((e.key===storage||e.key===null)&&localStorage.getItem(storage)!==observed){
+     if(opening&&!modal.open&&!busy){location.reload();return}
+     stale();
+   }
+ });
+ window.addEventListener('online',()=>{if(!document.hidden&&!modal.open)resume()});
+ window.addEventListener('pageshow',e=>{if(e.persisted)resume()});
+ setInterval(()=>{if(linked()&&!document.hidden&&!opening&&!modal.open&&!photoMode)background()},90000);
+ if(incoming||query27.has('connect'))queueMicrotask(()=>incoming&&!linked()?receive(incoming.match(/.{1,4}/g)?.join('-')||''):home());
+ return {
+   get linked(){return linked()},save:snapshot,stale,separate,hidden:background,resume,
+   start(fn){check(()=>{close();fn()},fn)},
+   settings:()=>linked()?btn('transfer28',session.conflict?'저장본 비교':'저장 후 기기 전환','primary')+btn('manageSync28','기기 연결 · '+status()):btn('manageSync28','기기 연결'),
+   controls:()=>linked()?{transfer28:transfer,manageSync28:home}:{manageSync28:home}
+ };
+}
 function newGame(){
  if(!hasSave)return beginFresh(true);
  menu('새 도시 선택',desc('기존 도시는 설정에서 한 번 복구할 수 있습니다.')+btn('coast23','해안 마을 · 건물과 도로가 있는 도시','primary')+btn('vacant23','빈 땅 · 시청과 도로부터 시작')+btn('cancel23','뒤로'),{
@@ -6838,18 +7141,20 @@ if(hasSave){
  $('new23').textContent='빈 땅에서 시작';
  if(demo)$('enterTitle').textContent='체험 시작';
 }
-$('enter23').onclick=begin;$('new23').onclick=newGame;$('import23').onclick=()=>$('loadFile').click();
+$('enter23').onclick=()=>devices?.linked?devices.start(begin):begin();$('new23').onclick=newGame;$('import23').onclick=()=>$('loadFile').click();
 View.resize();View.center();View.mode?.(1);View.title?.(0);View.rebuild(introCity,introModel);
 if(View.is3D){
    $('fly25').hidden=false;
    if(showcase)$('finishPhoto').setAttribute('aria-label','게임 시작 화면으로 돌아가기');
-   $('fly25').onclick=()=>{
+   const startFlight=()=>{
      begin();lens(bay27||7);photoLight=bay27?1:showcase?0:1;applyLight();
      if(!still&&!bay27)View.tour.flight(true);
      travelLabel();showScene(true)
    };
+   $('fly25').onclick=()=>devices?.linked?devices.start(startFlight):startFlight();
    if(showcase)$('fly25').onclick()
  }else if(showcase)location.replace(location.pathname);
+ if(!showcase&&!demo&&window.MaruCloud)devices=installDevices(window.MaruCloud);
  requestAnimationFrame(frame)
 })();
 </script>
@@ -6876,4 +7181,246 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+QRCode for JavaScript • Copyright (c) 2009 Kazuhiko Arase. MIT License
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+==============================================================
+This product also include the following software:
+==============================================================
+
+ QRCode for JavaScript
+
+ Copyright (c) 2009 Kazuhiko Arase
+
+ URL: http://www.d-project.com/
+
+ Licensed under the MIT license:
+   http://www.opensource.org/licenses/mit-license.php
+
+ The word "QR Code" is registered trademark of 
+ DENSO WAVE INCORPORATED
+   http://www.denso-wave.com/qrcode/faqpatent-e.html
+
+Located in ./vendor/QRCode
+- project has been modified to work in Node and some refactoring was done for code cleanup
  -->
