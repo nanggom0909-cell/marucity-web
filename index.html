@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' data: blob: https://marucity-sync.vercel.app">
 <meta name="theme-color" content="#0b2230"><meta name="apple-mobile-web-app-capable" content="yes">
-<title>마루시티 3.1 · 도시 성장의 시대</title>
+<title>마루시티 3.2 · 도시 성장의 시대</title>
 <link rel="stylesheet" href="city-2ee1ec7c3a3f.css">
 </head>
 <body class="opening loading31">
@@ -15,7 +15,7 @@
       <path d="M4 28 16 8l10 16 9-14 16 18M4 33q6 4 12 0t12 0 12 0 12 0M5 40q6 3 12 0t12 0 12 0 10 0"/>
     </svg>MARU CITY
   </div>
-  <span id="edition">WEB　3.1</span>
+  <span id="edition">WEB　3.2</span>
   <div class="entrance">
     <div class="place23"><span></span> 도시 성장의 시대</div>
     <h1>마루시티</h1>
@@ -92,7 +92,7 @@
    started=true;window.flat31=flat;
    actions.hidden=true;label.textContent='해솔만을 준비하고 있어요.';
    try{
-     await script('play-ab0e5d12e8f8.js');
+     await script('play-1fb7e57e3d1b.js');
      el('load31').hidden=true;document.body.classList.remove('loading31')
    }catch{
      label.textContent='게임을 불러오지 못했어요.';
@@ -134,8 +134,8 @@
          const url=URL.createObjectURL(new Blob([data],{type:f.type}));
          assets[f.url]=url;
          if(f.type.startsWith('image/')){
-           const im=new Image();im.src=url;
-           if(im.decode)await im.decode()
+           // decode() waits for a visible frame. A covered window would stall into the timeout.
+           await new Promise((resolve,reject)=>{const im=new Image();im.onload=resolve;im.onerror=reject;im.src=url})
          }else work=url
        }
      }
@@ -159,6 +159,6 @@
  const key='maru-city-web-v2.8';
  try{if(!opts.has('flight')&&!opts.has('bay')&&!opts.has('demo')&&localStorage.getItem(key+'-flat')==='1')return launch(true)}catch{}
  await load()
-})([{"url":"assets/Aggregate-3ffc06ab4e89.webp","type":"image/webp","size":614762},{"url":"assets/asphalt_04-arm-296f3945cbb5.jpg","type":"image/jpeg","size":65886},{"url":"assets/asphalt_04-Diffuse-11a8132be695.jpg","type":"image/jpeg","size":251621},{"url":"assets/asphalt_04-nor_gl-804dd3d88bb4.jpg","type":"image/jpeg","size":228292},{"url":"assets/Basin26-3244aa50bbe5.webp","type":"image/webp","size":581796},{"url":"assets/Beacon-d3c9e7b4a219.glb","type":"model","size":1629896},{"url":"assets/brick_pavement_04-arm-5b188809c5ac.jpg","type":"image/jpeg","size":185621},{"url":"assets/brick_pavement_04-Diffuse-864871087e10.jpg","type":"image/jpeg","size":194082},{"url":"assets/brick_pavement_04-nor_gl-0c9968af9472.jpg","type":"image/jpeg","size":215539},{"url":"assets/day-4b4270b9e2dc.jpg","type":"image/jpeg","size":83946},{"url":"assets/Facade27-e71705c93655.webp","type":"image/webp","size":324816},{"url":"assets/Haesol26-5785894f60cc.glb","type":"model","size":888836},{"url":"assets/HaesolAtlas-78ff7f8e8f11.png","type":"image/png","size":3288749},{"url":"assets/HaesolLab-4ac50a797af3.glb","type":"model","size":1463080},{"url":"assets/harbor3d-4d3003dd698a.js","type":"text/javascript","size":763315},{"url":"assets/Masonry-3942e8f34608.webp","type":"image/webp","size":404240},{"url":"assets/night-339106d9dfa4.jpg","type":"image/jpeg","size":131891},{"url":"assets/PavementAO-e12278f52c8a.png","type":"image/png","size":61992},{"url":"assets/red_brick-arm-fc724b936b72.jpg","type":"image/jpeg","size":155111},{"url":"assets/red_brick-Diffuse-178d806eed47.jpg","type":"image/jpeg","size":179725},{"url":"assets/red_brick-nor_gl-06bb33744805.jpg","type":"image/jpeg","size":297133},{"url":"assets/Roughcast-ef7ec169b506.webp","type":"image/webp","size":364830},{"url":"assets/Street25-8898dbf6bd79.glb","type":"model","size":68616},{"url":"assets/sunset-ff856ca46a58.jpg","type":"image/jpeg","size":112579},{"url":"assets/TideArch-4a62ac469341.glb","type":"model","size":660164}]);
+})([{"url":"assets/Aggregate-3ffc06ab4e89.webp","type":"image/webp","size":614762},{"url":"assets/asphalt_04-arm-296f3945cbb5.jpg","type":"image/jpeg","size":65886},{"url":"assets/asphalt_04-Diffuse-11a8132be695.jpg","type":"image/jpeg","size":251621},{"url":"assets/asphalt_04-nor_gl-804dd3d88bb4.jpg","type":"image/jpeg","size":228292},{"url":"assets/Basin26-3244aa50bbe5.webp","type":"image/webp","size":581796},{"url":"assets/Beacon-d3c9e7b4a219.glb","type":"model","size":1629896},{"url":"assets/brick_pavement_04-arm-5b188809c5ac.jpg","type":"image/jpeg","size":185621},{"url":"assets/brick_pavement_04-Diffuse-864871087e10.jpg","type":"image/jpeg","size":194082},{"url":"assets/brick_pavement_04-nor_gl-0c9968af9472.jpg","type":"image/jpeg","size":215539},{"url":"assets/day-4b4270b9e2dc.jpg","type":"image/jpeg","size":83946},{"url":"assets/Facade27-e71705c93655.webp","type":"image/webp","size":324816},{"url":"assets/Haesol26-5785894f60cc.glb","type":"model","size":888836},{"url":"assets/HaesolAtlas-79877bbd46d0.webp","type":"image/webp","size":563578},{"url":"assets/HaesolLab-4ac50a797af3.glb","type":"model","size":1463080},{"url":"assets/harbor3d-3ecdd48feb35.js","type":"text/javascript","size":775339},{"url":"assets/Masonry-3942e8f34608.webp","type":"image/webp","size":404240},{"url":"assets/night-339106d9dfa4.jpg","type":"image/jpeg","size":131891},{"url":"assets/PavementAO-e12278f52c8a.png","type":"image/png","size":61992},{"url":"assets/red_brick-arm-fc724b936b72.jpg","type":"image/jpeg","size":155111},{"url":"assets/red_brick-Diffuse-178d806eed47.jpg","type":"image/jpeg","size":179725},{"url":"assets/red_brick-nor_gl-06bb33744805.jpg","type":"image/jpeg","size":297133},{"url":"assets/Roughcast-ef7ec169b506.webp","type":"image/webp","size":364830},{"url":"assets/Street25-8898dbf6bd79.glb","type":"model","size":68616},{"url":"assets/sunset-ff856ca46a58.jpg","type":"image/jpeg","size":112579},{"url":"assets/TideArch-4a62ac469341.glb","type":"model","size":660164}]);
 </script>
 </body></html>
